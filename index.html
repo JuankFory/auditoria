@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Biblia de Auditoría de Sistemas: consulta rápida del marco COSO 2013 y sus 17 principios.">
+  <title>Biblia de Auditoría | COSO 2013</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Inicio">
+        <span class="brand-mark">BA</span>
+        <span><strong>BIBLIA DE AUDITORÍA</strong><small>CONSULTA PROFESIONAL</small></span>
+      </a>
+      <div class="side-label">MARCO ASIGNADO</div>
+      <div class="framework-card"><span class="framework-icon">◈</span><div><strong>COSO 2013</strong><small>Control interno integrado</small></div></div>
+      <div class="side-label">COMPONENTES</div>
+      <nav id="componentNav" class="component-nav" aria-label="Filtrar por componente"></nav>
+      <div class="sidebar-foot"><span class="status-dot"></span> Biblioteca de consulta<br><small>17 principios · 5 componentes</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="crumb">Biblioteca <span>/</span> Marcos de control <span>/</span> <b>COSO 2013</b></div>
+        <div class="top-tag"><span class="status-dot"></span> MODO CONSULTA</div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">MARCO DE CONTROL INTERNO · 2013</div>
+          <h1>Auditar con criterio.<br><em>Controlar con evidencia.</em></h1>
+          <p>Una guía de consulta rápida para relacionar los principios COSO con objetivos de control, evidencias, pruebas de auditoría y riesgos en el entorno organizacional y tecnológico.</p>
+          <div class="hero-meta"><span>◈ 5 componentes</span><span>▦ 17 principios</span><span>⌕ Búsqueda inteligente</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="cube"><div class="cube-top"></div><div class="cube-front"></div><div class="cube-side"></div></div>
+          <div class="art-label">INTERNAL<br>CONTROL<br><b>FRAMEWORK</b></div>
+          <span class="art-node node-a"></span><span class="art-node node-b"></span><span class="art-node node-c"></span>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Resumen del marco">
+        <div class="stat"><span class="stat-icon">◈</span><div><strong>05</strong><small>Componentes</small></div></div>
+        <div class="stat"><span class="stat-icon">▦</span><div><strong>17</strong><small>Principios</small></div></div>
+        <div class="stat"><span class="stat-icon">⌕</span><div><strong>25</strong><small>Palabras clave</small></div></div>
+        <div class="stat"><span class="stat-icon">✓</span><div><strong>05</strong><small>Campos por ficha</small></div></div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading">
+          <div><div class="eyebrow dark">CENTRO DE CONSULTA</div><h2>Encuentra un control</h2><p>Busca por principio, numeral, evidencia, técnica, riesgo o palabra clave.</p></div>
+          <div class="result-count" id="resultCount">17 fichas disponibles</div>
+        </div>
+
+        <div class="search-panel">
+          <div class="searchbox"><span class="search-symbol">⌕</span><input id="searchInput" type="search" placeholder="Ej. accesos privilegiados, fraude, principio 11..." autocomplete="off"><kbd>BUSCAR</kbd><button id="clearSearch" class="clear-btn" aria-label="Limpiar búsqueda">×</button></div>
+          <div class="keyword-head"><span>PALABRAS CLAVE</span><small>Selecciona una para filtrar</small></div>
+          <div id="keywords" class="keywords"></div>
+        </div>
+
+        <div class="active-filters" id="activeFilters" hidden><span id="filterSummary"></span><button id="resetFilters">Limpiar filtros ×</button></div>
+        <div id="cards" class="cards-grid" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state" hidden><div class="empty-icon">⌕</div><h3>No encontramos coincidencias</h3><p>Prueba con otro término o limpia los filtros para consultar los 17 principios.</p><button id="emptyReset" class="button-primary">Ver todos los principios</button></div>
+      </section>
+
+      <footer class="footer"><div><strong>BIBLIA DE AUDITORÍA DE SISTEMAS</strong><span>Herramienta académica de consulta · COSO 2013</span></div><span>Contenido de apoyo para auditoría · No sustituye el marco oficial</span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
